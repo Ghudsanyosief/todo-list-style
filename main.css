@@ -1,0 +1,68 @@
+.completed {
+    text-decoration: line-through;
+}
+
+   .recykelBin {
+    
+   font-size: x-large;
+   margin-left: 10h;
+   }
+
+ul{
+    
+font-size: x-large;
+font-weight: bold;
+       
+    
+}
+h1{
+    color: black;
+    font-size: 50px;
+    font-weight: bold;
+  text-align: center;
+
+   
+ 
+}
+label{
+    color: white;
+}
+#inputTodo{
+    border: 1px solid black;
+   /* padding: 10px 100px 10px 1px;*/
+    width: 250px;
+    height: 30px;
+    font-size: x-large;
+    font-weight: bold;
+    
+}
+#inputTodo.inputblue{
+    border-color: blue;
+}
+button{
+   border: 1px solid black;
+   /* padding: 10px 100px 10px 1px;*/
+    width: 50px;
+    height: 34px;
+    color: lightgrey;
+    color: black;
+    font-weight: bold;
+    font-size: large
+} 
+section{
+
+    border: 1px solid white;
+   padding: 30px 30px 30px 100px;
+  background-color: white;
+  
+    margin-top: 1px;
+
+    margin-left: 500px;
+    width: 400px;
+   
+   
+    /* align-self: start;*/
+}
+body{
+    background-color: pink;
+}
