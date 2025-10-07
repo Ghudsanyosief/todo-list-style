@@ -9,3 +9,15 @@ section{
     align-content: center;
     
 }*/
+#todosection{
+
+    border: 1px solid white;
+   padding: 30px 30px 30px 100px;
+  background-color: white;
+  
+    margin-top: 1px;
+
+    margin-left: 500px;
+    width: 400px;
+}
+

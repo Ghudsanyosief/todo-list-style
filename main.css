@@ -49,7 +49,7 @@ button{
     font-weight: bold;
     font-size: large
 } 
-section{
+#todosection{
 
     border: 1px solid white;
    padding: 30px 30px 30px 100px;
@@ -59,10 +59,69 @@ section{
 
     margin-left: 500px;
     width: 400px;
-   
+   animation-name: bordermove;
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
    
     /* align-self: start;*/
 }
+/*#todosection.animera1{
+    animation-name: bordermove;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    }*/
+    @keyframes bordermove {
+        0%{
+            opacity: 0;
+            transform: translateY(-500px);
+        }
+       50%{
+            
+            transform: translateY(50px);
+        }
+        100%{
+           opacity: 1;
+            transform: translateY(0px);
+        }
+    }
+
 body{
     background-color: pink;
+}
+small{
+    animation-name: changecolor;
+    animation-duration: 2s;
+    animation-delay: 2s;
+    animation-iteration-count: 2;
+   animation-fill-mode: both;
+}
+@keyframes changecolor {
+    0%{
+        opacity: 0;
+        color: red;
+    }
+    20%{
+        
+        opacity: 1;
+        color: red;
+              
+    }
+     40%{
+        opacity: 0;
+        color: red;
+    }
+    60%{
+        
+        opacity: 1;
+        color: red;
+}
+    80%{
+        opacity: 0;
+        color: red;
+    }
+    100%{
+        
+        opacity: 1;
+        color: red;
+}
 }
