@@ -12,8 +12,29 @@ ul{
     
 font-size: x-large;
 font-weight: bold;
-       
+list-style: none;
+transform: translateY(100px);
+animation-name: listmove;
+animation-duration: 2s;
+animation-iteration-count: 2;
+   animation-fill-mode: both;   
     
+}
+@keyframes listmove {
+    0%{
+        opacity: 1;
+        transform: translateY(100px);
+    }
+   /* 50%{
+      opacity: 1;
+        transform: translateY(0px);
+    }*/
+
+     100%{
+       opacity: 1;
+        transform: translateY(0px);
+    }
+
 }
 h1{
     color: black;
@@ -88,40 +109,23 @@ button{
 body{
     background-color: pink;
 }
-small{
+.textred{
+   
+    color: red;
+    text-align: center;
+    font-style: italic;
     animation-name: changecolor;
-    animation-duration: 2s;
-    animation-delay: 2s;
-    animation-iteration-count: 2;
-   animation-fill-mode: both;
+    animation-duration: 1s;
+    /*animation-delay: 1s;*/
+
+   animation-iteration-count: 2;
+ /* animation-fill-mode: both;*/
+  
 }
 @keyframes changecolor {
-    0%{
+   50%{
         opacity: 0;
-        color: red;
+      
     }
-    20%{
-        
-        opacity: 1;
-        color: red;
-              
-    }
-     40%{
-        opacity: 0;
-        color: red;
-    }
-    60%{
-        
-        opacity: 1;
-        color: red;
-}
-    80%{
-        opacity: 0;
-        color: red;
-    }
-    100%{
-        
-        opacity: 1;
-        color: red;
-}
+   
 }

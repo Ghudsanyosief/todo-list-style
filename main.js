@@ -25,7 +25,7 @@ function addList(){
     if(textTodo.length ==0)
    {
     infoText.textContent = "Input must not be empty";
-      
+     infoText.setAttribute("class", "textred");
      return;
    
     } 
