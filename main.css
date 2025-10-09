@@ -1,11 +1,12 @@
 .completed {
     text-decoration: line-through;
+    color: grey;
 }
 
    .recykelBin {
     
-   font-size: x-large;
-   margin-left: 10h;
+   font-size: large;
+   margin-left: 20px;
    }
 
 ul{
@@ -40,7 +41,7 @@ h1{
     color: black;
     font-size: 50px;
     font-weight: bold;
-  text-align: center;
+    text-align: center;
 
    
  
@@ -57,7 +58,8 @@ label{
     font-weight: bold;
     
 }
-#inputTodo.inputblue{
+
+#inputTodo:hover {
     border-color: blue;
 }
 button{
@@ -128,4 +130,7 @@ body{
       
     }
    
+}
+p{
+    text-align: center;
 }

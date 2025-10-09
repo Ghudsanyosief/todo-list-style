@@ -7,12 +7,12 @@ let textTodo = "";
 let count = 0;
 const arrayTodo = [];
 //inputTodo.classList.add("inputblue");
-
-inputTodo.addEventListener("click", borderBlue);
-function borderBlue(){
+completedElement.textContent = count  + " completed";
+//inputTodo.addEventListener("click", borderBlue);
+//function borderBlue(){
      
-inputTodo.setAttribute("class", "inputblue");
-}
+//inputTodo.setAttribute("class", "inputblue");
+//}
 
 addBtn.addEventListener("click", addList);
  function changeStatus(textTodo,status){
@@ -44,14 +44,14 @@ function addList(){
             {
             textItem.setAttribute("class", "");
             count--;
-            completedElement.textContent = count + "completed";
+            completedElement.textContent = count  + " completed";
             changeStatus(textItem.textContent,false);
            }
            else
             {
             textItem.setAttribute("class", "completed");
             count++;
-            completedElement.textContent = count + "completed";
+            completedElement.textContent = count  + " completed";
             changeStatus(textItem.textContent,true);
            }
 
@@ -60,7 +60,8 @@ function addList(){
     );
     item.appendChild(textItem);
     const recykelBin = document.createElement('span');
-    recykelBin.innerHTML = "&#128465;";
+    //recykelBin.innerHTML = "&#128465;";
+    recykelBin.innerHTML = "🗑️";
     recykelBin.classList.add("recykelBin");
     recykelBin.addEventListener("click", function(){
         item.remove();
