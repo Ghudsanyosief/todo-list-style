@@ -1,7 +1,18 @@
 .completed {
     text-decoration: line-through;
-    color: grey;
+    animation-name: textgrey;
+    animation-fill-mode: forwards;
+    animation-duration: 1s;
 }
+@keyframes textgrey{
+0% {
+   color: black; 
+}
+100% {
+   color: gray; 
+}
+}
+
 
    .recykelBin {
     
@@ -10,30 +21,23 @@
    }
 
 ul{
-    
+
 font-size: x-large;
 font-weight: bold;
 list-style: none;
-transform: translateY(100px);
+/*transform: translateY(100px);*/
 animation-name: listmove;
 animation-duration: 2s;
-animation-iteration-count: 2;
-   animation-fill-mode: both;   
+animation-timing-function: ease-in-out;
+ animation-fill-mode: both;   
     
 }
 @keyframes listmove {
     0%{
-        opacity: 1;
-        transform: translateY(100px);
+      transform: translateY(100px);
     }
-   /* 50%{
-      opacity: 1;
-        transform: translateY(0px);
-    }*/
-
-     100%{
-       opacity: 1;
-        transform: translateY(0px);
+   100%{
+       transform: translateY(0px);
     }
 
 }
@@ -49,23 +53,23 @@ h1{
 label{
     color: white;
 }
-#inputTodo{
+input{
     border: 1px solid black;
-   /* padding: 10px 100px 10px 1px;*/
-    width: 250px;
+       width: 250px;
     height: 30px;
     font-size: x-large;
     font-weight: bold;
     
 }
 
-#inputTodo:hover {
-    border-color: blue;
+input:focus {
+    
+    outline: 1px solid blue;
 }
+
 button{
    border: 1px solid black;
-   /* padding: 10px 100px 10px 1px;*/
-    width: 50px;
+       width: 50px;
     height: 34px;
     color: lightgrey;
     color: black;
@@ -85,14 +89,7 @@ button{
    animation-name: bordermove;
     animation-duration: 1s;
     animation-fill-mode: forwards;
-   
-    /* align-self: start;*/
-}
-/*#todosection.animera1{
-    animation-name: bordermove;
-    animation-duration: 2s;
-    animation-fill-mode: forwards;
-    }*/
+      }
     @keyframes bordermove {
         0%{
             opacity: 0;
@@ -118,11 +115,9 @@ body{
     font-style: italic;
     animation-name: changecolor;
     animation-duration: 1s;
-    /*animation-delay: 1s;*/
-
+    
    animation-iteration-count: 2;
- /* animation-fill-mode: both;*/
-  
+   
 }
 @keyframes changecolor {
    50%{
@@ -132,5 +127,8 @@ body{
    
 }
 p{
+    text-align: center;
+}
+small{
     text-align: center;
 }
