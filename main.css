@@ -4,131 +4,133 @@
     animation-fill-mode: forwards;
     animation-duration: 1s;
 }
-@keyframes textgrey{
-0% {
-   color: black; 
-}
-100% {
-   color: gray; 
-}
+
+@keyframes textgrey {
+    0% {
+        color: black;
+    }
+
+    100% {
+        color: grey;
+    }
 }
 
+.recykelBin {
 
-   .recykelBin {
-    
-   font-size: large;
-   margin-left: 20px;
-   }
-
-ul{
-
-font-size: x-large;
-font-weight: bold;
-list-style: none;
-/*transform: translateY(100px);*/
-animation-name: listmove;
-animation-duration: 2s;
-animation-timing-function: ease-in-out;
- animation-fill-mode: both;   
-    
+    font-size: large;
+    margin-left: 20px;
 }
+
+ul {
+    margin-left: 70px;
+    font-size: x-large;
+    font-weight: bold;
+    list-style: none;
+    animation-name: listmove;
+    animation-duration: 2s;
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: both;
+
+}
+
 @keyframes listmove {
-    0%{
-      transform: translateY(100px);
+    0% {
+        transform: translateY(100px);
     }
-   100%{
-       transform: translateY(0px);
+
+    100% {
+        transform: translateY(0px);
     }
 
 }
-h1{
+
+h1 {
     color: black;
     font-size: 50px;
     font-weight: bold;
     text-align: center;
 
-   
- 
 }
-label{
+
+label {
     color: white;
 }
-input{
+
+input {
     border: 1px solid black;
-       width: 250px;
+    width: 250px;
     height: 30px;
     font-size: x-large;
     font-weight: bold;
-    
+
 }
 
 input:focus {
-    
     outline: 1px solid blue;
 }
 
-button{
-   border: 1px solid black;
-       width: 50px;
-    height: 34px;
+button {
+    border: 1px solid black;
+    width: 50px;
+    height: 30px;
     color: lightgrey;
     color: black;
     font-weight: bold;
-    font-size: large
-} 
-#todosection{
+    font-size: large;
+}
 
+#todosection {
     border: 1px solid white;
-   padding: 30px 30px 30px 100px;
-  background-color: white;
-  
+    padding: 30px 30px 30px 100px;
+    background-color: white;
     margin-top: 1px;
-
     margin-left: 500px;
     width: 400px;
-   animation-name: bordermove;
+    animation-name: bordermove;
     animation-duration: 1s;
     animation-fill-mode: forwards;
-      }
-    @keyframes bordermove {
-        0%{
-            opacity: 0;
-            transform: translateY(-500px);
-        }
-       50%{
-            
-            transform: translateY(50px);
-        }
-        100%{
-           opacity: 1;
-            transform: translateY(0px);
-        }
+}
+
+@keyframes bordermove {
+    0% {
+        opacity: 0;
+        transform: translateY(-500px);
     }
 
-body{
-    background-color: pink;
+    50% {
+
+        transform: translateY(50px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0px);
+    }
 }
-.textred{
-   
+
+body {
+    background-color: rgb(247, 155, 155);
+}
+
+.textred {
+
     color: red;
-    text-align: center;
+    font-size: medium;
+    margin-left: 110px;
     font-style: italic;
     animation-name: changecolor;
     animation-duration: 1s;
-    
-   animation-iteration-count: 2;
-   
+    animation-iteration-count: 2;
+
 }
+
 @keyframes changecolor {
-   50%{
+    50% {
         opacity: 0;
-      
     }
-   
 }
-p{
+
+p {
     text-align: center;
-}
-small{
-    text-align: center;
+    font-size: large;
 }

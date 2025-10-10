@@ -6,7 +6,7 @@ const infoText = document.querySelector("small");
 let textTodo = "";
 let count = 0;
 const arrayTodo = [];
-completedElement.textContent = count  + " completed";
+completedElement.textContent = count  +  " completed";
 addBtn.addEventListener("click", addList);
  function changeStatus(textTodo,status){
     let findIndex = arrayTodo.map(t => t.name).indexOf(textTodo);
@@ -38,14 +38,14 @@ function addList(){
             {
             textItem.setAttribute("class", "");
             count--;
-            completedElement.textContent = count  + " completed";
+            completedElement.textContent = count  +  " completed";
             changeStatus(textItem.textContent,false);
            }
            else
             {
             textItem.setAttribute("class", "completed");
             count++;
-            completedElement.textContent = count  + " completed";
+            completedElement.textContent = count  +  " completed";
             changeStatus(textItem.textContent,true);
            }
 
